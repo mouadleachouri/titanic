@@ -1,0 +1,7 @@
+# Competition data and intermediate files are not redistributed
+*.csv
+!v1-scripts/output/xgboost.csv
+!v2-notebooks/predict.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/
